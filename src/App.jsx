@@ -135,7 +135,7 @@ public void loginTest() {
         <div className="mx-auto max-w-7xl">
           <div className="mb-14 text-center">
             <h3 className="text-4xl font-bold">
-              Healenium Architecture1
+              Healenium Architecture setup new
             </h3>
           </div>
 
